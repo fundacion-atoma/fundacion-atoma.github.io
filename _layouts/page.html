@@ -1,11 +1,33 @@
 ---
 layout: default
 ---
-
-<section class="bg-brand-light-gray py-20 px-6">
-  <div class="container mx-auto max-w-4xl">
-    <div class="markdown-container bg-white p-10 md:p-16 rounded-lg shadow-sm">
-      {{ content}}
+{% comment %}El primer # del markdown pasa al encabezado (última palabra en dorado) y los ## forman el índice.{% endcomment %}
+{% assign body = content %}{% assign h1 = "" %}
+{% if content contains '</h1>' %}
+  {% assign h1block = content | split: '</h1>' | first %}
+  {% assign h1 = h1block | split: '>' | last | strip %}
+  {% assign body = content | remove_first: h1block | remove_first: '</h1>' %}
+{% endif %}
+{% assign words = h1 | split: ' ' %}
+{% assign parts = body | split: '<h2 id="' %}
+<header class="hero page-hero">
+  <div class="hero-media"></div>
+  <div class="wrap">
+    <div class="atom-sm" aria-hidden="true"><img class="on-dark" src="/assets/images/icon-white.png" alt=""><img class="on-light" src="/assets/images/icon-purple.png" alt=""></div>
+    {% if h1 != "" %}<h1 class="page-title">{% for w in words %}{% if forloop.last and forloop.length > 1 %}<span class="it">{{ w }}</span>{% else %}{{ w }} {% endif %}{% endfor %}</h1>{% endif %}
+  </div>
+</header>
+<section class="legal" style="padding-top:40px">
+  <div class="wrap{% if parts.size > 2 %} legal-grid{% endif %}">
+    {% if parts.size > 2 %}
+    <aside class="toc">
+      <ol>{% for p in parts offset:1 %}{% assign id = p | split: '"' | first %}{% assign t = p | split: '</h2>' | first | split: '">' | last %}
+        <li><a href="#{{ id }}">{{ t }}</a></li>{% endfor %}
+      </ol>
+    </aside>
+    {% endif %}
+    <div class="legal-body md">
+      {{ body }}
     </div>
   </div>
 </section>
