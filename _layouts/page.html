@@ -10,14 +10,13 @@ layout: default
 {% endif %}
 {% assign words = h1 | split: ' ' %}
 {% assign parts = body | split: '<h2 id="' %}
-<header class="hero page-hero">
-  <div class="hero-media"></div>
+<header class="page-hero">
   <div class="wrap">
-    <div class="atom-sm" aria-hidden="true"><img class="on-dark" src="/assets/images/icon-white.png" alt=""><img class="on-light" src="/assets/images/icon-purple.png" alt=""></div>
+    <span class="mark" aria-hidden="true"><img class="on-dark" src="/assets/images/icon-white.png" alt=""><img class="on-light" src="/assets/images/icon-purple.png" alt=""></span>
     {% if h1 != "" %}<h1 class="page-title">{% for w in words %}{% if forloop.last and forloop.length > 1 %}<span class="it">{{ w }}</span>{% else %}{{ w }} {% endif %}{% endfor %}</h1>{% endif %}
   </div>
 </header>
-<section class="legal" style="padding-top:40px">
+<section class="legal">
   <div class="wrap{% if parts.size > 2 %} legal-grid{% endif %}">
     {% if parts.size > 2 %}
     <aside class="toc">

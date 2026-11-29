@@ -10,6 +10,7 @@
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
   <title>{{ page.title | default: "Fundación Átoma" }}</title>
+  <meta name="theme-color" content="#340C6D">
   <meta name="description" content="{{ page.description | default: site.description | strip }}">
 
   <!-- Favicon -->
@@ -23,10 +24,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Kalam:wght@700&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
   {% if page.url == '/' or page.url == '/index.html' %}
   <!-- Solo en inicio: tipografías por las que va cambiando la palabra "todas" -->
-  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600&family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Balsamiq+Sans:ital,wght@1,700&family=Gloock&family=Pangolin&family=Playfair+Display:ital,wght@1,600&family=Atma:wght@600&family=DM+Serif+Text:ital@1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Mali:wght@600&family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Balsamiq+Sans:ital,wght@1,700&family=Gloock&family=Pangolin&family=Playfair+Display:ital,wght@1,600&family=Atma:wght@600&family=DM+Serif+Text:ital@1&display=swap" rel="stylesheet">
   {% endif %}
   <link rel="stylesheet" href="/assets/css/styles.css">
   <script>(function(){var t;try{t=localStorage.getItem('atoma-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.setAttribute('data-theme',t)})()</script>

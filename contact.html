@@ -3,10 +3,9 @@ layout: default
 title: "Contacto"
 description: "Contáctanos: escríbenos a fundacionatoma@gmail.com."
 ---
-<header class="hero page-hero">
-  <div class="hero-media"></div>
+<header class="page-hero">
   <div class="wrap">
-    <div class="atom-sm" aria-hidden="true"><img class="on-dark" src="/assets/images/icon-white.png" alt=""><img class="on-light" src="/assets/images/icon-purple.png" alt=""></div>
+    <span class="mark" aria-hidden="true"><img class="on-dark" src="/assets/images/icon-white.png" alt=""><img class="on-light" src="/assets/images/icon-purple.png" alt=""></span>
     <span class="label"><b>●</b> Contáctanos</span>
     <h1 class="page-title">Hablemos de lo que podemos <span class="it">construir</span></h1>
     <p class="lead">Resolvemos tus dudas y te respondemos lo antes posible.</p>
@@ -17,13 +16,13 @@ description: "Contáctanos: escríbenos a fundacionatoma@gmail.com."
   <div class="wrap two">
     <div class="reveal">
       <span class="label"><b>01</b> — Información de contacto</span>
-      <h3 style="margin-top:28px;color:var(--muted);font-weight:400;font-size:15px;letter-spacing:.04em">Correo electrónico</h3>
+      <p class="contact-label">Correo electrónico</p>
       <a class="mailbig" href="mailto:fundacionatoma@gmail.com">fundacionatoma@gmail.com</a>
       <div class="socials"><a href="https://facebook.com/fundacionatoma/about/" target="_blank" rel="noopener">Facebook</a><a href="https://instagram.com/fundacionatoma" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/fundacionatoma" target="_blank" rel="noopener">X</a><a href="https://linkedin.com/company/fundacionatoma" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
     <div class="reveal" data-d=".1">
-      <span class="label" style="margin-bottom:22px"><b>02</b> — Envíanos un mensaje</span>
-      <form action="https://api.web3forms.com/submit" method="POST" style="margin-top:22px">
+      <span class="label"><b>02</b> — Envíanos un mensaje</span>
+      <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="462ea8e8-ed27-4c61-a24b-4e285e7aa217">
         <input type="hidden" name="redirect" value="https://fundacionatoma.org/ok">
         <div><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required></div>
@@ -31,7 +30,7 @@ description: "Contáctanos: escríbenos a fundacionatoma@gmail.com."
         <div class="full"><label for="phone">Teléfono</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
         <div class="full"><label for="message">¿En qué podemos colaborar?</label><textarea id="message" name="message" required></textarea></div>
         <div class="full" data-captcha="true"></div>
-        <div class="full"><button class="btn btn-gold" type="submit" style="border:0;cursor:pointer">Enviar Mensaje <span class="arr"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10L10 2M4 2h6v6"/></svg></span></button></div>
+        <div class="full"><button class="btn btn-gold" type="submit">Enviar Mensaje <span class="arr" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10L10 2M4 2h6v6"/></svg></span></button></div>
       </form>
     </div>
   </div>
