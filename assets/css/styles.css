@@ -6,18 +6,18 @@
    Tipografía: Sora Negrita (títulos), Sora Seminegrita (subtítulos),
                Didact Gothic (texto)
    ========================================================= */
-html,body{background:#0C0419}
+html,body{background:#220A47}
 
 :root{
   /* marca */
   --violet:#340C6D; --violet-support:#9552F2; --lilac:#B88CF7;
   --gold:#B8AE29;   --gold-accent:#F2E852;
   /* superficies (oscuro por defecto) */
-  --bg:#0C0419; --bg-2:#140829; --surface:rgba(255,255,255,.04); --surface-2:rgba(255,255,255,.07);
+  --bg:#220A47; --bg-2:#2C0F5A; --surface:rgba(255,255,255,.04); --surface-2:rgba(255,255,255,.07);
   --ink:#F6F2FC; --muted:rgba(246,242,252,.66); --faint:rgba(246,242,252,.4);
   --line:rgba(255,255,255,.1); --line-strong:rgba(255,255,255,.22);
   --accent:var(--gold-accent);            /* palabras destacadas */
-  --violet-grad:linear-gradient(155deg,#4B1A99 0%,var(--violet) 55%,#1C0740 100%);
+  --violet-grad:linear-gradient(155deg,#5D24BC 0%,#44138E 55%,#330F6E 100%);
   --fill-from:rgba(246,242,252,.22);      /* manifiesto: gris → blanco */
   /* tipo */
   --sans:"Sora",system-ui,sans-serif; --body:"Didact Gothic",system-ui,sans-serif;
@@ -86,9 +86,9 @@ h3{font-size:21px;line-height:1.25;font-weight:600;letter-spacing:-.02em}
 
 /* ---------- navegación ---------- */
 .nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;width:min(1100px,100% - 24px);display:flex;align-items:center;gap:12px;
-  padding:8px 8px 8px 18px;border-radius:999px;background:rgba(14,5,28,.5);border:1px solid rgba(255,255,255,.1);
+  padding:8px 8px 8px 18px;border-radius:999px;background:rgba(34,10,71,.55);border:1px solid rgba(255,255,255,.1);
   backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);transition:background .3s,box-shadow .3s}
-.nav.scrolled{background:rgba(14,5,28,.85)}
+.nav.scrolled{background:rgba(34,10,71,.88)}
 [data-theme="light"] .nav{background:rgba(255,255,255,.66);border-color:var(--line);box-shadow:0 8px 30px -14px rgba(52,12,109,.22)}
 [data-theme="light"] .nav.scrolled{background:rgba(255,255,255,.92)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.01em;margin-right:auto}
@@ -125,16 +125,16 @@ h3{font-size:21px;line-height:1.25;font-weight:600;letter-spacing:-.02em}
 }
 
 /* ---------- hero de inicio (video Fluir) ---------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 64px;overflow:hidden;isolation:isolate;background:#0C0419}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 64px;overflow:hidden;isolation:isolate;background:#220A47}
 .hero-media{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .intro-video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 45%;pointer-events:none;
   -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
 .intro-video::-webkit-media-controls{display:none!important}
 .hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(180deg,rgba(12,4,25,.4) 0%,transparent 22%,transparent 44%,rgba(12,4,25,.6) 76%,rgba(12,4,25,.95) 100%),
-             radial-gradient(60% 55% at 15% 85%,rgba(12,4,25,.55),transparent 70%)}
+  background:linear-gradient(180deg,rgba(34,10,71,.4) 0%,transparent 22%,transparent 44%,rgba(34,10,71,.6) 76%,rgba(34,10,71,.95) 100%),
+             radial-gradient(60% 55% at 15% 85%,rgba(34,10,71,.55),transparent 70%)}
 .hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;align-items:end;gap:40px}
-.hero .display{margin-top:22px;text-shadow:0 4px 40px rgba(12,4,25,.45)}
+.hero .display{margin-top:22px;text-shadow:0 4px 40px rgba(34,10,71,.45)}
 .hero .side{display:grid;gap:24px;justify-items:start}
 .hero .side p{color:var(--muted);font-size:18px;max-width:380px}
 .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
